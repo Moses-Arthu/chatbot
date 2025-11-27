@@ -1,0 +1,133 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body{
+    height: 100vh;
+    background: linear-gradient(90deg, #01305F, #3A8DD5);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* MAIN CHATBOT CONTAINER */
+.container{
+    width: 520px;  /* INCREASED WIDTH */
+    height: 580px;
+    padding: 20px;
+    background: rgba(255, 255, 255, 0.15);
+    border-radius: 20px;
+    backdrop-filter: blur(15px);
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+    display: flex;
+    flex-direction: column;
+}
+
+
+/* USER MESSAGE */
+.user-message{
+    background: #1E88FF;
+    color: white;
+    padding: 12px 15px;
+    margin-bottom: 15px;
+    width: fit-content;
+    max-width: 95%;   /* MADE LONGER */
+    border-radius: 8px;
+    align-self: flex-end;
+}
+
+/* BOT MESSAGE */
+.bot-message{
+    background: #ffffff;
+    color: #333;
+    padding: 12px 15px;
+    margin-bottom: 15px;
+    width: fit-content;
+    max-width: 95%;   /* MADE LONGER */
+    border-radius: 8px;
+    align-self: flex-start;
+}
+
+/* INPUT SECTION */
+.input-area{
+    display: flex;
+    background: rgba(255,255,255,0.3);
+    padding: 10px;
+    border-radius: 12px;
+    margin-top: 10px;
+}
+
+.user-input{
+    flex: 1;
+    padding: 12px;     /* INCREASED */
+    background: #ffffff;
+    border: 1px solid rgba(255,255,255,0.4);
+    border-radius: 8px;
+    outline: none;
+    font-size: 16px;   /* INCREASED */
+}
+
+.send-button{
+    margin-left: 8px;
+    padding: 0 18px;
+    background: #1E88FF;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+}
+.send-button:hover{
+    background: #0d6ad6;
+}
+.chat-header {
+    text-align: center;
+    margin-bottom: 15px;
+     font-size: 18px;
+}
+
+.chat-header h1 {
+    color: white;
+    font-size: 28px;
+    font-weight: 600;
+}
+
+.bot-emoji {
+    font-size: 28px;
+    margin-left: 6px;
+}
+.message {
+    margin: 10px 0;
+    max-width: 80%;
+    padding: 10px;
+    border-radius: 10px;
+    line-height: 1.4;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.5);
+}
+
+/* USER message → RIGHT */
+.user-message {
+    background: #1E88FF;
+    color: white;
+    align-self: flex-end;
+    margin-left: auto;
+}
+
+/* BOT message → LEFT */
+.bot-message {
+    background: #ffffff;
+    color: #333;
+    align-self: flex-start;
+    flex: 1;
+    overflow: auto;
+}
+
+.chat-bot {
+    flex: 1;
+    padding: 15px;
+    overflow-y: auto;
+    background: transparent;
+}
